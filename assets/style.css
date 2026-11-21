@@ -42,7 +42,7 @@ p:last-child{margin-bottom:0}
 
 .topbar{background:var(--navy-deep);color:rgba(255,255,255,.6);font-size:.85rem}
 .topbar__in{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;padding:.7rem var(--gut);max-width:var(--wrap);margin:0 auto}
-.topbar a{text-decoration:none}
+.topbar a{text-decoration:none;white-space:nowrap}
 .topbar a:hover{color:#fff}
 .topbar__meta{display:flex;gap:1.6rem;align-items:center}
 .topbar__lang{color:var(--brass-lt)}
@@ -237,13 +237,14 @@ img.portrait{display:block;width:100%;height:auto;padding:0;object-fit:cover}
 .band h2{color:#fff;max-width:20ch}
 
 .footer{background:var(--navy-deep);color:rgba(255,255,255,.55);font-size:.92rem}
-.footer__grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2.4rem;padding:clamp(46px,6vw,72px) 0 2.4rem}
+.footer__grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2.4rem;padding-block:clamp(46px,6vw,72px) 2.4rem}
 .footer h4{color:#fff;font-size:1.02rem;margin-bottom:1rem}
 .footer ul{list-style:none;padding:0;margin:0}
 .footer li{margin-bottom:.55rem}
 .footer a{text-decoration:none}
 .footer a:hover{color:var(--brass-lt)}
-.legal{border-top:1px solid var(--line-dk);padding:1.7rem 0 2.3rem;font-size:.79rem;color:rgba(255,255,255,.4);line-height:1.7}
+/* Divider drawn inside the .wrap gutters so it lines up with the text */
+.legal{background:linear-gradient(var(--line-dk),var(--line-dk)) no-repeat var(--gut) 0/calc(100% - 2*var(--gut)) 1px;padding-block:1.7rem 2.3rem;font-size:.79rem;color:rgba(255,255,255,.4);line-height:1.7}
 .todo{color:var(--brass-lt);background:rgba(185,138,68,.12);padding:0 .35rem;border-radius:2px}
 .note{font-size:.83rem;color:#7A889A;background:var(--mist);border-left:2px solid var(--brass);padding:1rem 1.2rem;margin-top:1.8rem}
 .section--navy .note{background:rgba(255,255,255,.05);color:rgba(255,255,255,.6)}
@@ -310,7 +311,7 @@ img.portrait{display:block;width:100%;height:auto;padding:0;object-fit:cover}
 @media (max-width:720px){
   .header__in{gap:1rem}
   .header .btn{padding:.6rem 1rem;font-size:.88rem}
-  .topbar__meta span{display:none}
+  .topbar__meta span,.topbar__hide-sm{display:none}
   .services,.services--3,.posts,.quotes,.steps,.facts,.schemes,.islamic,.footer__grid,.form__grid{grid-template-columns:1fr}
   .fact{border-right:0;border-bottom:1px solid var(--line-dk)}
   .calc__big{flex-direction:column;align-items:flex-start;gap:.2rem}
