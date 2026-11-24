@@ -38,6 +38,21 @@ $current = $pages ? basename($pages[0], '.php') : '';
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?= $title ?></title>
 <meta name="description" content="<?= $description ?>">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#0C1C2E">
+<?php $url = 'https://www.mylendingpartner.com.au/' . ($current === 'index' ? '' : $current); ?>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="My Lending Partner">
+<meta property="og:title" content="<?= $title ?>">
+<meta property="og:description" content="<?= $description ?>">
+<meta property="og:url" content="<?= $url ?>">
+<meta property="og:image" content="https://www.mylendingpartner.com.au/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500&family=Noto+Sans+Sinhala:wght@400;600&family=Noto+Sans+Tamil:wght@400;600&display=swap" rel="stylesheet">
