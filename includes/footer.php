@@ -37,7 +37,7 @@
       <ul>
         <li><a href="tel:+61420661919">0420 661 919</a></li>
         <li><a href="https://wa.me/61420661919">WhatsApp</a></li>
-        <li><a href="mailto:afkar@lendd.com.au">afkar@lendd.com.au</a></li>
+        <li><a href="mailto:afkar@mylendingpartner.com.au">afkar@mylendingpartner.com.au</a></li>
         <li>Australia-wide</li>
         <li class="social"><a href="https://www.linkedin.com/in/afkar-mumthas-a0b1a6158" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a><a href="https://www.instagram.com/afkar.lenddfinance" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></a><a href="https://www.facebook.com/share/1RA2jsMB3F/" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></li>
       </ul>
@@ -51,7 +51,7 @@
       <a href="disclaimer" style="color:rgba(255,255,255,.6)">Disclaimer</a>
     </p>
     <p style="margin-top:1rem">
-      Mohamed Afkar Mumthas trading as My Lending Partner, ABN 80 443 406 507, is an authorised Credit Representative (553499) of Australian Finance Group Ltd ABN 11 066 385 822, Australian Credit Licence 389087.
+      Mohamed Afkar Mumthas trading as My Lending Partner under Lendd Group Pty Ltd, ABN 80 443 406 507, is an authorised Credit Representative (553499) of Australian Finance Group Ltd ABN 11 066 385 822, Australian Credit Licence 389087.
     </p>
     <p style="margin-top:.8rem">
       Member of the Finance Brokers Association of Australia (FBAA) and the Australian Financial Complaints Authority (AFCA).

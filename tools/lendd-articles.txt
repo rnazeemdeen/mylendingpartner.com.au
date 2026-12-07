@@ -1,0 +1,27 @@
+# Lendd articles shown on /resources, in display order: "Category | slug"
+# Slug is the part after https://www.lendd.com.au/post/
+
+Buying a home | could-your-home-loan-pre-approval-be-out-of-date
+Buying a home | 3-ways-pre-approval-can-give-buyers-an-edge
+Buying a home | how-long-does-it-really-take-to-get-a-home-loan
+Buying a home | how-to-make-an-offer-on-a-home
+Buying a home | what-you-should-know-before-buying-subject-to-finance
+Buying a home | how-to-know-if-you-re-paying-a-fair-price
+Buying a home | property-valuation-what-you-need-to-know-when-buying-a-home
+Buying a home | how-to-avoid-this-common-home-buyer-trap
+Buying a home | bank-of-mum-and-dad-why-a-written-agreement-can-make-sense
+
+Building | how-to-turn-your-new-build-dreams-into-reality
+Building | explainer-how-construction-loans-work
+Building | buying-land-to-build-on-later-what-you-need-to-know
+
+Loan basics | decisions-decisions-fixed-rate-vs-variable-home-loan-rate
+Loan basics | how-much-does-lmi-really-add-to-a-home-s-cost
+Loan basics | how-to-nail-a-home-loan-if-you-re-self-employed
+
+Refinancing & home owners | considering-refinancing-your-mortgage-here-are-some-questions-to-ask
+Refinancing & home owners | 5-tips-to-help-you-clear-your-mortgage-by-retirement
+Refinancing & home owners | feeling-the-pinch-8-ways-to-find-extra-money-in-your-household-budget
+
+Investing | how-to-buy-an-investment-property-using-your-home-s-equity
+Investing | what-you-should-know-about-buying-a-tenanted-investment-property

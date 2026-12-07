@@ -22,8 +22,9 @@ include __DIR__ . '/includes/header.php';
     <p>
       <b>Broker:</b> Mohamed Afkar Mumthas (known as Afkar)<br>
       <b>Credit Representative:</b> Australian Credit Representative 553499<br>
+      <b>Trading as:</b> My Lending Partner, under Lendd Group Pty Ltd<br>
       <b>Licensee:</b> Australian Finance Group Ltd (AFG), ACN 066 385 822, Australian Credit Licence 389087<br>
-      <b>Contact:</b> <a href="tel:+61420661919">0420 661 919</a> &middot; <a href="mailto:afkar@lendd.com.au">afkar@lendd.com.au</a>
+      <b>Contact:</b> <a href="tel:+61420661919">0420 661 919</a> &middot; <a href="mailto:afkar@mylendingpartner.com.au">afkar@mylendingpartner.com.au</a>
     </p>
 
     <h2>Lenders and products</h2>

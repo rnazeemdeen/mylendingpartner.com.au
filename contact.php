@@ -22,7 +22,7 @@ include __DIR__ . '/includes/header.php';
       <dl class="cinfo">
         <dt>Mobile</dt><dd><a href="tel:+61420661919">0420 661 919</a></dd>
         <dt>WhatsApp</dt><dd><a href="https://wa.me/61420661919">Message on WhatsApp</a></dd>
-        <dt>Email</dt><dd><a href="mailto:afkar@lendd.com.au">afkar@lendd.com.au</a></dd>
+        <dt>Email</dt><dd><a href="mailto:afkar@mylendingpartner.com.au">afkar@mylendingpartner.com.au</a></dd>
         <dt>Languages</dt><dd><span class="scr">English &middot; &#3523;&#3538;&#3458;&#3524;&#3517; &middot; &#2980;&#2990;&#3007;&#2996;&#3021;</span><br><span style="font-size:.88rem;color:rgba(255,255,255,.6)">Loan documents are in English</span></dd>
         <dt>Servicing</dt><dd>Australia-wide</dd>
         <dt>Hours</dt><dd>Mon&ndash;Fri 9:00am &ndash; 6:00pm<br>Evenings and weekends by appointment</dd>

@@ -43,15 +43,23 @@ $current = $pages ? basename($pages[0], '.php') : '';
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <meta name="theme-color" content="#0C1C2E">
-<?php $url = 'https://www.mylendingpartner.com.au/' . ($current === 'index' ? '' : $current); ?>
+<?php
+// Pages can set $canonical (e.g. republished articles point at the original) and $ogImage
+$url = $canonical ?? 'https://www.mylendingpartner.com.au/' . ($current === 'index' ? '' : $current);
+?>
+<link rel="canonical" href="<?= htmlspecialchars($url, ENT_QUOTES) ?>">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="My Lending Partner">
 <meta property="og:title" content="<?= $title ?>">
 <meta property="og:description" content="<?= $description ?>">
-<meta property="og:url" content="<?= $url ?>">
+<meta property="og:url" content="<?= htmlspecialchars($url, ENT_QUOTES) ?>">
+<?php if (isset($ogImage)): ?>
+<meta property="og:image" content="<?= htmlspecialchars($ogImage, ENT_QUOTES) ?>">
+<?php else: ?>
 <meta property="og:image" content="https://www.mylendingpartner.com.au/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<?php endif; ?>
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -65,7 +73,7 @@ $current = $pages ? basename($pages[0], '.php') : '';
     <div class="topbar__meta">
       <a href="tel:+61420661919">0420 661 919</a>
       <a class="topbar__hide-sm" href="https://wa.me/61420661919">WhatsApp</a>
-      <a class="topbar__hide-sm" href="mailto:afkar@lendd.com.au">afkar@lendd.com.au</a>
+      <a class="topbar__hide-sm" href="mailto:afkar@mylendingpartner.com.au">afkar@mylendingpartner.com.au</a>
       <span class="topbar__lang scr">English &middot; &#3523;&#3538;&#3458;&#3524;&#3517; &middot; &#2980;&#2990;&#3007;&#2996;&#3021;</span>
     </div>
     <div>

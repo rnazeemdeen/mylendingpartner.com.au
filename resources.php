@@ -1,61 +1,32 @@
 <?php
 $title = 'Resources | Guides for Borrowers';
-$description = 'Plain-English guides on LMI, fixed versus variable, pre-approval, self-employed lending and Islamic home finance.';
+$description = 'Guides on pre-approval, building, fixed versus variable, LMI, self-employed lending, refinancing and investing.';
 $active = 'resources';
 include __DIR__ . '/includes/header.php';
+require_once __DIR__ . '/includes/articles.php';
+
+$groups = [];
+foreach (articles_all() as $a) $groups[$a['category']][] = $a;
 ?>
 
 <section class="phero">
   <div class="wrap">
     <p class="crumb"><a href="./">Home</a> <span style="opacity:.5">/</span> Resources</p>
-    <h1>The questions I get asked most, answered properly.</h1>
-    <p>Written rather than syndicated. If something here doesn't answer your question, ask me directly.</p>
+    <h1>Guides for the questions I get asked most.</h1>
+    <p>A selection of articles from the Lendd Group blog. If something here doesn't answer your question, ask me directly.</p>
   </div>
 </section>
 
-<section class="section">
+<?php $i = 0; foreach ($groups as $category => $articles): ?>
+<section class="section<?= $i++ % 2 ? ' section--mist' : '' ?>">
   <div class="wrap">
+    <div class="head"><h2><?= htmlspecialchars($category) ?></h2></div>
     <div class="posts">
-      <a class="post" href="#">
-        <div class="post__img">Article image</div>
-        <p class="post__meta">First home buyers</p>
-        <h3>Lenders Mortgage Insurance, and the ways to avoid it</h3>
-        <p>LMI isn't a penalty, it's a risk premium. Here's what it actually costs, when it's worth paying, and the three routes around it.</p>
-      </a>
-      <a class="post" href="#">
-        <div class="post__img">Article image</div>
-        <p class="post__meta">Refinancing</p>
-        <h3>Fixed, variable or split: how to actually decide</h3>
-        <p>The answer depends less on rate forecasts than on how much certainty your household budget needs. A framework rather than a prediction.</p>
-      </a>
-      <a class="post" href="#">
-        <div class="post__img">Article image</div>
-        <p class="post__meta">Islamic finance</p>
-        <h3>How Islamic home finance structures actually work</h3>
-        <p>Co-ownership, leasing and cost-plus arrangements, compared without the jargon and without the sales pitch.</p>
-      </a>
-      <a class="post" href="#">
-        <div class="post__img">Article image</div>
-        <p class="post__meta">Buying</p>
-        <h3>What pre-approval does and doesn't guarantee</h3>
-        <p>Plenty of buyers bid at auction believing they're covered. Here's exactly where pre-approval stops.</p>
-      </a>
-      <a class="post" href="#">
-        <div class="post__img">Article image</div>
-        <p class="post__meta">Self-employed</p>
-        <h3>Why two lenders give you two different borrowing limits</h3>
-        <p>Add-backs, retained profits and averaging. The same financials can support very different numbers.</p>
-      </a>
-      <a class="post" href="#">
-        <div class="post__img">Article image</div>
-        <p class="post__meta">Investing</p>
-        <h3>Cross-collateralisation, and why it causes problems later</h3>
-        <p>It feels efficient at the time. The difficulty shows up when you want to sell one property or release equity.</p>
-      </a>
+<?php foreach ($articles as $a) echo '      ' . article_card($a) . "\n"; ?>
     </div>
-    <!-- Build note: these are article stubs, waiting on Afkar's drafts. Write them originally rather than republishing aggregator-syndicated content (duplicate-content problems). -->
   </div>
 </section>
+<?php endforeach; ?>
 
 <section class="band">
   <div class="wrap band__in">

@@ -200,6 +200,10 @@ img.portrait{display:block;width:100%;height:auto;padding:0;object-fit:cover}
 .post h3{font-size:1.15rem;margin-bottom:.45rem}
 .post:hover h3{color:var(--brass)}
 .post p{font-size:.93rem;margin:0}
+img.post__img{display:block;width:100%;height:auto;object-fit:cover}
+.article__title{max-width:24ch}
+.article__img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin-bottom:2rem}
+.article a{color:var(--brass)}
 
 .contact{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(34px,5vw,68px)}
 .cinfo dt{font-size:.81rem;font-weight:700;color:var(--brass);margin-bottom:.2rem}
